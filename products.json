@@ -1,0 +1,29 @@
+[
+  {
+    "id": "p1",
+    "name": "Куртаи мардона",
+    "price": 250,
+    "category": "Либос",
+    "description": "Куртаи сифатнок аз матои пахтагӣ, андозаҳои гуногун мавҷуданд.",
+    "image": "https://via.placeholder.com/500x500.png?text=Курта",
+    "in_stock": true
+  },
+  {
+    "id": "p2",
+    "name": "Кроссовкаи спортӣ",
+    "price": 450,
+    "category": "Пойафзол",
+    "description": "Кроссовкаи мустаҳкам барои варзиш ва рӯзгор.",
+    "image": "https://via.placeholder.com/500x500.png?text=Кроссовка",
+    "in_stock": true
+  },
+  {
+    "id": "p3",
+    "name": "Соати дастӣ",
+    "price": 320,
+    "category": "Аксессуар",
+    "description": "Соати заррин бо дизайни муосир.",
+    "image": "https://via.placeholder.com/500x500.png?text=Соат",
+    "in_stock": false
+  }
+]
